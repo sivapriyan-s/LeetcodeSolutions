@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 5 | 0 | 10 |
+| 5 | 6 | 0 | 11 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [Java](Easy/0001-two-sum/solution.java) |
 | 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | [Java](Medium/0053-maximum-subarray/solution.java) |
+| 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Java](Medium/0054-spiral-matrix/solution.java) |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Java](Medium/0075-sort-colors/solution.java) |
 | 0162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | Array, Binary Search | [Java](Medium/0162-find-peak-element/solution.java) |
 | 0164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Sorting, Bucket Sort, Radix Sort, Pigeonhole Principle | [Java](Medium/0164-maximum-gap/solution.java) |
