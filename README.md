@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 6 | 0 | 12 |
+| 7 | 6 | 0 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Java](Medium/0075-sort-colors/solution.java) |
 | 0162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | Array, Binary Search | [Java](Medium/0162-find-peak-element/solution.java) |
 | 0164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Sorting, Bucket Sort, Radix Sort, Pigeonhole Principle | [Java](Medium/0164-maximum-gap/solution.java) |
+| 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Java](Easy/0169-majority-element/solution.java) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](Easy/0217-contains-duplicate/solution.java) |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Java](Medium/0229-majority-element-ii/solution.java) |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [Java](Easy/0387-first-unique-character-in-a-string/solution.java) |
