@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 6 | 0 | 14 |
+| 8 | 7 | 0 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,6 +24,7 @@ My solutions to LeetCode problems.
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Java](Medium/0229-majority-element-ii/solution.java) |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [Java](Easy/0387-first-unique-character-in-a-string/solution.java) |
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array, Hash Table | [Java](Easy/0448-find-all-numbers-disappeared-in-an-array/solution.java) |
+| 0451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting | [Java](Medium/0451-sort-characters-by-frequency/solution.java) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Java](Easy/0867-transpose-matrix/solution.java) |
 | 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting | [Java](Easy/0977-squares-of-a-sorted-array/solution.java) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Java](Easy/1572-matrix-diagonal-sum/solution.java) |
